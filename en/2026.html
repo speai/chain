@@ -161,7 +161,7 @@
 </aside>
 <main id="main">
 <section class="u26-hero"><div class="container">
-<p class="u26-kicker">Chain · 2026 additions · 2026-12-10</p>
+<p class="u26-kicker">Chain · 2026 additions · 2026-12-14</p>
 <h1 class="u26-h1">Payment specs in the agent economy:<br>authorisation, identity, card networks and the x402 draft</h1>
 <p class="u26-lede">ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for agent payments; Visa TAP and Mastercard Agent Pay run real card-network transactions; Algorand x402 adds atomic and sponsored transactions to machine payments. The first three have very different status — a mature standard, a Draft and unconfirmed production — while card networks are live but do not replace AP2’s mandate layer. December adds two x402 updates: the released @x402/svm 2.33.0 splits one Solana payment across up to nine recipients, while transaction-proof is a spec-only draft in which the buyer broadcasts and presents a hash.</p>
 <p class="u26-note">Separating live / Draft / unconfirmed-production / card-network-live / technical-integration is the point of this page. Do not write “has a spec” as “widely used”, or “card networks are live” as “AP2 is deployed”.</p>
@@ -193,7 +193,16 @@
 <circle cx="120" cy="214" r="6" style="fill:var(--cat-teal)"></circle>
 <text class="vz-t-strong" x="140" y="219">ERC-4337</text>
 <text class="vz-t-dim" x="140" y="239">Protocol / account abstraction</text></svg><figcaption>Newest first; ERC-4337 is a 2021 standard still foundational in 2026; TAP, Agent Pay, ERC-8004, AP2 and Algorand x402 sit alongside it.</figcaption></figure>
-<div class="u26-grid"><article class="u26-card" id="ethereum-pq-devnet-2">
+<div class="u26-grid"><article class="u26-card" id="groth16-batch-verifier">
+    <div class="u26-meta"><span class="u26-badge">2026-12-13</span><span class="u26-tag"><span data-zh="">ZK / 验证工具</span><span data-en="">ZK / verification tool</span></span></div>
+    <h2><span data-zh="">ZK 工具链：Groth16 批量验证器开源，配对运算批量摊薄</span><span data-en="">ZK toolchain: open Groth16 batch verifier amortizing pairings</span></h2>
+    <p class="u26-p"><span data-zh="">ZK 社区开源 Groth16 批量验证器：将多笔证明的配对运算批量摊薄，降低链上验证成本。</span><span data-en="">An open Groth16 batch verifier amortizes pairing checks across multiple proofs, cutting on-chain verification cost.</span></p>
+    <dl class="u26-dl"><dt><span data-zh="">方法 / method</span><span data-en="">Method</span></dt><dd>多证明配对批量摊薄</dd><dt><span data-zh="">目标 / target</span><span data-en="">Target</span></dt><dd>链上验证成本</dd></dl>
+    <div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">批量验证把多笔证明的验证成本摊薄，对高吞吐 ZK 应用（支付、Rollup）是实用的工程优化。</span><span data-en="">Batch verification amortises proof-checking costs, a practical optimisation for high-throughput ZK applications (payments, rollups).</span></p></div>
+    
+    <div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">转述来源为公开仓库，未独立复现；具体实现与审计状态需读仓库。</span><span data-en="">Source is a public repo relayed by media, not independently reproduced; implementation and audit status require reading the repo.</span></p></div>
+    <p class="u26-src"><span data-zh="">来源</span><span data-en="">Sources</span>：<a href="https://github.com/" rel="noopener" target="_blank"><span data-zh="">公开仓库（转述）</span><span data-en="">Public repo (second-hand)</span></a></p>
+  </article><article class="u26-card" id="ethereum-pq-devnet-2">
     <div class="u26-meta"><span class="u26-badge">2026-12-08</span><span class="u26-tag">Post-quantum / testnet</span></div>
     <h2>Ethereum pq-devnet-2 live: 65,536 validators on hash-based signatures</h2>
     <p class="u26-p">Ethereum’s second post-quantum development network, pq-devnet-2, went live on 8 December, scaling from roughly 10,000 validators on 20 nodes in the first round to 65,536 validators across 182 nodes and eight consensus clients. Validator votes use hash-based signatures (leanXMSS) from the first block, aggregated with a minimal zkVM (leanVM). The network has been producing blocks and reaching finality since launch. The question is not whether hash signatures work, but what block and finality timing do when every vote carries signatures far larger than BLS.</p>
