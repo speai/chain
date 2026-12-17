@@ -96,7 +96,7 @@
 </aside>
 <main id="main">
 <section class="u26-hero"><div class="container">
-<p class="u26-kicker">Chain · 2026 additions · 2026-12-14</p>
+<p class="u26-kicker">Chain · 2026 additions · 2026-12-17</p>
 <h1 class="u26-h1">Payment specs in the agent economy:<br/>authorisation, identity, card networks and the x402 draft</h1>
 <p class="u26-lede">ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for agent payments; Visa TAP and Mastercard Agent Pay run real card-network transactions; Algorand x402 adds atomic and sponsored transactions to machine payments. The first three have very different status — a mature standard, a Draft and unconfirmed production — while card networks are live but do not replace AP2’s mandate layer. December adds two x402 updates: the released @x402/svm 2.33.0 splits one Solana payment across up to nine recipients, while transaction-proof is a spec-only draft in which the buyer broadcasts and presents a hash.</p>
 <p class="u26-note">Separating live / Draft / unconfirmed-production / card-network-live / technical-integration is the point of this page. Do not write “has a spec” as “widely used”, or “card networks are live” as “AP2 is deployed”.</p>
@@ -128,7 +128,16 @@
 <circle cx="120" cy="214" r="6" style="fill:var(--cat-teal)"></circle>
 <text class="vz-t-strong" x="140" y="219">ERC-4337</text>
 <text class="vz-t-dim" x="140" y="239">protocol / account abstraction</text></svg><figcaption>Newest first; ERC-4337 is a 2021 standard still foundational in 2026; TAP, Agent Pay, ERC-8004, AP2 and Algorand x402 sit alongside it.</figcaption></figure>
-<div class="u26-grid"><article class="u26-card" id="groth16-batch-verifier">
+<div class="u26-grid"><article class="u26-card" id="shibarium-first-x402">
+<div class="u26-meta"><span class="u26-badge">2026-12-16</span><span class="u26-tag">x402 / payments</span></div>
+<h2>Shibarium settles its first x402 payment: a 0.01 WBONE test with a gas-paying facilitator</h2>
+<p class="u26-p">Shiba Inu developer Mazrael announced on 16 December that x402 payments are live on Shibarium, with the first 0.01 wrapped BONE (WBONE) test transaction settled at 02:19 UTC. A facilitator paid about 0.0001 BONE in gas, so the payer only signed and needed no gas. It supports six tokens — USDC, USDT, DAI, SHIB, TREAT and WBONE — with one-time Permit2 approval; the facilitator code uses Permit2 and the Coinbase x402 proxy at the same address and is on GitHub. As of the morning of 16 December there had been no SHIB payment and the payer was not confirmed to be an AI agent. Background: Coinbase launched x402 in May 2025; the Linux Foundation took it over in April 2026, and the x402 Foundation started on 14 July with 40 members including Google, Visa and Mastercard.</p>
+<dl class="u26-dl"><dt>Chain</dt><dd>Shibarium</dd><dt>First tx</dt><dd>2026-12-16 02:19 UTC, 0.01 WBONE (test)</dd><dt>Gas</dt><dd>Facilitator pays ~0.0001 BONE; payer only signs</dd><dt>Tokens</dt><dd>USDC / USDT / DAI / SHIB / TREAT / WBONE</dd><dt>Auth</dt><dd>One-time Permit2; facilitator uses Permit2 + Coinbase x402 proxy at the same address</dd><dt>Status</dt><dd>Code on GitHub; AI-agent payer not confirmed</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>x402 turns HTTP 402 into a machine-callable paid endpoint; Shibarium adds a Layer-2 settlement path and demonstrates the typical wallet experience of facilitator-paid gas plus Permit2.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The first transaction is a 0.01 WBONE test and there has been no SHIB payment, so it says nothing yet about real demand; the payer is not confirmed to be an AI agent; the code/contracts have no third-party audit, and Permit2 and facilitators carry custody/abuse risk; assess Shibarium liquidity and bridge risk yourself.</p></div>
+<p class="u26-src">Sources：<a href="https://coindesk.cc/story/2026/12/shibarium-first-x402-payment-shib-ai-rail" rel="noopener" target="_blank">CoinDesk.cc report</a> · <a href="https://cryptocompass.com/articles/shiba-inu-enters-ai-payment-economy-as-shibarium-settles-first-x402-transaction" rel="noopener" target="_blank">CryptoCompass</a></p>
+</article>
+<article class="u26-card" id="groth16-batch-verifier">
 <div class="u26-meta"><span class="u26-badge">2026-12-13</span><span class="u26-tag">ZK / verification tool</span></div>
 <h2>ZK toolchain: open Groth16 batch verifier amortizing pairings</h2>
 <p class="u26-p">An open Groth16 batch verifier amortizes pairing checks across multiple proofs, cutting on-chain verification cost.</p>
