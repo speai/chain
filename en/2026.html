@@ -6,20 +6,20 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Payment specs in the agent economy: authorisation…</title>
-<meta content="ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for…" name="description"/>
+<meta content="2026 chain additions: Sui Agent Payments beta plus Algorand x402, ERC-4337, ERC-8004, AP2, Visa TAP and Mastercard Agent Pay — specs, status and limits." name="description"/>
 <link href="https://chain.specul.com/en/2026.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Chain" property="og:site_name"/>
 <meta content="https://chain.specul.com/en/2026.html" property="og:url"/>
 <meta content="Payment specs in the agent economy: authorisation…" property="og:title"/>
-<meta content="ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for…" property="og:description"/>
+<meta content="2026 chain additions: Sui Agent Payments beta plus Algorand x402, ERC-4337, ERC-8004, AP2, Visa TAP and Mastercard Agent Pay — specs, status and limits." property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <link href="/brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="/u26.css?v=d60e521e91f6" rel="stylesheet"/>
+<link href="/u26.css?v=d94e4666938e" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Payment specs in the agent economy: authorisation…","description":"ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for…","url":"https://chain.specul.com/en/2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <meta content="Payment specs in the agent economy: authorisation…" name="twitter:title"/><meta content="ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for…" name="twitter:description"/><link href="https://chain.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
@@ -97,9 +97,9 @@
 </aside>
 <main id="main">
 <section class="u26-hero"><div class="container">
-<p class="u26-kicker">Chain · 2026 additions · 2026-12-17</p>
+<p class="u26-kicker">Chain · 2026 additions · 2026-12-18</p>
 <h1 class="u26-h1">Payment specs in the agent economy:<br/>authorisation, identity, card networks and the x402 draft</h1>
-<p class="u26-lede">ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for agent payments; Visa TAP and Mastercard Agent Pay run real card-network transactions; Algorand x402 adds atomic and sponsored transactions to machine payments. The first three have very different status — a mature standard, a Draft and unconfirmed production — while card networks are live but do not replace AP2’s mandate layer. December adds two x402 updates: the released @x402/svm 2.33.0 splits one Solana payment across up to nine recipients, while transaction-proof is a spec-only draft in which the buyer broadcasts and presents a hash.</p>
+<p class="u26-lede">New on 17 December: Sui Agent Payments enters mainnet public beta with x402, a self-custodied USDC vault and on-chain budget contracts. ERC-4337 handles custom accounts without consensus changes; ERC-8004 handles why an unknown agent is trusted; AP2 handles authorisation evidence for agent payments; Visa TAP and Mastercard Agent Pay run real card-network transactions; Algorand x402 adds atomic and sponsored transactions to machine payments. The first three have very different status — a mature standard, a Draft and unconfirmed production — while card networks are live but do not replace AP2’s mandate layer. December adds two x402 updates: the released @x402/svm 2.33.0 splits one Solana payment across up to nine recipients, while transaction-proof is a spec-only draft in which the buyer broadcasts and presents a hash.</p>
 <p class="u26-note">Separating live / Draft / unconfirmed-production / card-network-live / technical-integration is the point of this page. Do not write “has a spec” as “widely used”, or “card networks are live” as “AP2 is deployed”.</p>
 </div></section>
 <section class="u26-section"><div class="container">
@@ -129,7 +129,16 @@
 <circle cx="120" cy="214" r="6" style="fill:var(--cat-teal)"></circle>
 <text class="vz-t-strong" x="140" y="219">ERC-4337</text>
 <text class="vz-t-dim" x="140" y="239">protocol / account abstraction</text></svg><figcaption>Newest first; ERC-4337 is a 2021 standard still foundational in 2026; TAP, Agent Pay, ERC-8004, AP2 and Algorand x402 sit alongside it.</figcaption></figure>
-<div class="u26-grid"><article class="u26-card" id="shibarium-first-x402">
+<div class="u26-grid"><article class="u26-card u26-card--media" id="sui-agent-payments">
+<div class="u26-meta"><span class="u26-badge">2026-12-17</span><span class="u26-tag">Machine payments / x402</span></div>
+<figure class="u26-card-fig"><img alt="Mobile payment for illustration (not the Sui product UI); Sui Agent Payments uses USDC and on-chain budget contracts for" decoding="async" height="450" loading="lazy" src="../assets/updates/sui-agent-payments.webp" width="800"/><figcaption><span class="u26-fig-cap">Mobile payment for illustration (not the Sui product UI); Sui Agent Payments uses USDC and on-chain budget contracts for pay-per-call agents.</span><span class="u26-credit"><a href="https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg" rel="noopener" target="_blank">Richard Tanzer Fotografie / VeroPay</a> · CC BY-SA 3.0 · Wikimedia Commons</span></figcaption></figure>
+<h2>Sui Agent Payments enters mainnet public beta: x402 with a self-custodied USDC vault and on-chain budget limits</h2>
+<p class="u26-p">Sui launched Agent Payments in public beta on its mainnet on 17 December: using x402 as the payment standard, users deposit USDC into a self-custodied vault and Sui smart contracts enforce total budget, per-transaction caps and expiry at settlement, with agents connecting through an MCP server; every payment produces an on-chain receipt and gas is sponsored. The launch catalogue lists 50+ pay-per-call services (54 named), including Alibaba Cloud Model Studio, Walrus, OpenRouter, Groq and Mistral. Third-party analysts caution that real agent purchasing is still a small share of x402 transactions, so actual usage on Sui needs continued observation.</p>
+<dl class="u26-dl"><dt>Status</dt><dd>Sui mainnet public beta; built on the x402 standard</dd><dt>Funds</dt><dd>Self-custodied USDC vault; settled by Sui smart contracts</dd><dt>Limits</dt><dd>Contract-enforced total budget, per-payment cap and expiry</dd><dt>Access</dt><dd>MCP server; sponsored gas; on-chain receipt per payment</dd><dt>Catalogue</dt><dd>50+ pay-per-call services at launch (54 listed)</dd><dt>Examples</dt><dd>Alibaba Cloud Model Studio, Walrus, OpenRouter, Groq, Mistral and more</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>It moves pay-per-call from prepaid API keys to on-chain authorisation: an agent can hold a budget credential with a total cap, per-payment limit and expiry, and merchants no longer need an account for every agent.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>Public-beta volume and real demand are unproven; the x402 ecosystem faces wash-trading and Sybil concerns; mainland China strictly regulates virtual-currency business, so this pilot should not be treated as a compliant domestic payment scheme.</p></div>
+</article>
+<article class="u26-card" id="shibarium-first-x402">
 <div class="u26-meta"><span class="u26-badge">2026-12-16</span><span class="u26-tag">x402 / payments</span></div>
 <h2>Shibarium settles its first x402 payment: a 0.01 WBONE test with a gas-paying facilitator</h2>
 <p class="u26-p">Shiba Inu developer Mazrael announced on 16 December that x402 payments are live on Shibarium, with the first 0.01 wrapped BONE (WBONE) test transaction settled at 02:19 UTC. A facilitator paid about 0.0001 BONE in gas, so the payer only signed and needed no gas. It supports six tokens — USDC, USDT, DAI, SHIB, TREAT and WBONE — with one-time Permit2 approval; the facilitator code uses Permit2 and the Coinbase x402 proxy at the same address and is on GitHub. As of the morning of 16 December there had been no SHIB payment and the payer was not confirmed to be an AI agent. Background: Coinbase launched x402 in May 2025; the Linux Foundation took it over in April 2026, and the x402 Foundation started on 14 July with 40 members including Google, Visa and Mastercard.</p>
