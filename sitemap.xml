@@ -50,7 +50,6 @@
   <url><loc>https://chain.specul.com/skyfire-agent-payments.html</loc></url>
   <url><loc>https://chain.specul.com/nevermined-pay.html</loc></url>
   <url><loc>https://chain.specul.com/2026.html</loc></url>
-  <url><loc>https://chain.specul.com/en/2026.html</loc></url>
   <url><loc>https://chain.specul.com/en/about.html</loc></url>
   <url><loc>https://chain.specul.com/en/acp-agentic-commerce.html</loc></url>
   <url><loc>https://chain.specul.com/en/akash-network.html</loc></url>
@@ -100,4 +99,9 @@
   <url><loc>https://chain.specul.com/en/w3c-did.html</loc></url>
   <url><loc>https://chain.specul.com/en/w3c-verifiable-credentials.html</loc></url>
   <url><loc>https://chain.specul.com/en/x402-http-payments.html</loc></url>
+  <url><loc>https://chain.specul.com/deep-reads/</loc><lastmod>2026-12-19</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/deep-reads/verifiable-credentials-for-agents.html</loc><lastmod>2026-12-19</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/en/2026.html</loc><lastmod>2026-12-19</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/en/deep-reads/</loc><lastmod>2026-12-19</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/en/deep-reads/verifiable-credentials-for-agents.html</loc><lastmod>2026-12-19</lastmod><priority>0.4</priority></url>
 </urlset>
