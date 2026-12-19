@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-46 entries.
+66 entries.
 
 - [Directory](https://chain.specul.com/index.html)
 - [How to use](https://chain.specul.com/about.html)
@@ -53,3 +53,23 @@
 - [Circle Gateway: a unified USDC balance and instant cross-chain settlement](https://chain.specul.com/circle-gateway.html) — Problem: when an agent calls services on several chains, pre-funding each chain 
 - [Skyfire: a payment network and budget control for AI agents](https://chain.specul.com/skyfire-agent-payments.html) — Problem: sign-up, card-on-file and top-ups put a human in the loop when an agent
 - [Nevermined Pay: credits, subscriptions and metered settlement on x402](https://chain.specul.com/nevermined-pay.html) — Problem: plain x402 asks for a signed payment on every request, so high-frequenc
+- [EIP-5792: Wallet Call API](https://chain.specul.com/eip-5792-wallet-call-api.html) — Intersection: an agent or dApp can ask the wallet to process several onchain wri
+- [ERC-7710: Smart Contract Delegation](https://chain.specul.com/erc-7710-smart-contract-delegation.html) — Intersection: ERC-7710 standardizes bounded delegation: a smart account authoriz
+- [ERC-7715: Request Permissions from Wallets](https://chain.specul.com/erc-7715-wallet-permissions.html) — Intersection: an agent can request execution permissions with rules such as expi
+- [ERC-7683: Cross Chain Intents](https://chain.specul.com/erc-7683-cross-chain-intents.html) — Intersection: an agent can act as a solver or originate intents, using one resol
+- [EIP-7594: PeerDAS — Peer Data Availability Sampling](https://chain.specul.com/eip-7594-peerdas.html) — Intersection: PeerDAS lets nodes verify blob availability while downloading a su
+- [OpenID for Verifiable Presentations 1.0 (OID4VP)](https://chain.specul.com/oid4vp.html) — Intersection: OID4VP defines how a verifier requests and receives verifiable cre
+- [SD-JWT-based Verifiable Digital Credentials (SD-JWT VC)](https://chain.specul.com/sd-jwt-vc.html) — Intersection: SD-JWT VC makes selectively disclosable JWTs a credential format, 
+- [W3C Verifiable Credential Data Integrity 1.0](https://chain.specul.com/w3c-vc-data-integrity.html) — Intersection: adds cryptographic proofs to structured credentials such as JSON-L
+- [European Digital Identity Wallet — Architecture and Reference Framework (ARF)](https://chain.specul.com/eudi-wallet-arf.html) — Intersection: the EUDI Wallet has citizens hold identity and qualification crede
+- [EU Data Act (Regulation on fair access to and use of data)](https://chain.specul.com/eu-data-act.html) — Intersection: rules on access to and sharing of connected-product data directly 
+- [Eclipse Dataspace Protocol (DSP)](https://chain.specul.com/eclipse-dataspace-protocol.html) — Intersection: data spaces use machine-readable policies to constrain whether dat
+- [W3C ODRL Information Model 2.2](https://chain.specul.com/w3c-odrl.html) — Intersection: a standard policy language to state whether data may be used for t
+- [The Data Provenance Initiative: A Large Scale Audit of Dataset Licensing & Attribution in AI](https://chain.specul.com/data-provenance-initiative.html) — Intersection: systematically audits the source, licence and attribution of 1,800
+- [W3C PROV-O: The PROV Ontology](https://chain.specul.com/w3c-prov-o.html) — Intersection: uses Entity–Activity–Agent relations to describe where training da
+- [SPDX 3.0.1 AI Profile](https://chain.specul.com/spdx-3-ai-profile.html) — Intersection: documents AI systems, models and datasets as a bill of materials w
+- [CycloneDX ML-BOM (Machine Learning Bill of Materials)](https://chain.specul.com/cyclonedx-mlbom.html) — Intersection: records models, datasets, training methods and framework configura
+- [MLCommons Croissant: metadata vocabulary for ML datasets](https://chain.specul.com/mlcommons-croissant.html) — Intersection: gives datasets a common machine-readable metadata vocabulary (fiel
+- [Golem Network: decentralized compute marketplace](https://chain.specul.com/golem-network.html) — Intersection: Golem organizes idle CPU/GPU resources into a decentralized market
+- [Aethir: distributed GPU cloud compute network](https://chain.specul.com/aethir-network.html) — Intersection: Aethir aggregates enterprise-grade GPUs into an on-demand network 
+- [Render Network: distributed GPU rendering and AI compute network](https://chain.specul.com/render-compute-network.html) — Intersection: Render extends from distributed 3D rendering to the Render Compute

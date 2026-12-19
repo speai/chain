@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-46 条。
+66 条。
 
 - [目录](https://chain.specul.com/index.html)
 - [怎么用](https://chain.specul.com/about.html)
@@ -53,3 +53,23 @@
 - [Circle Gateway：统一 USDC 余额与跨链即时结算](https://chain.specul.com/circle-gateway.html) — 问题：Agent 在多条链上调用服务时，如果每个链都要预置资金，资金效率很低，跨链桥又有等待与合约风险。 证据位置：Gateway 让用户把 USDC / EU
 - [Skyfire：给 AI Agent 的支付网络与预算控制](https://chain.specul.com/skyfire-agent-payments.html) — 问题：Agent 调用第三方服务时，开户、绑卡、充值都卡在人这边；需要一个 agent 能持有预算、按次付款的钱包层。 证据位置：Skyfire 提供面向 ag
 - [Nevermined Pay：x402 上的额度、订阅与计量结算](https://chain.specul.com/nevermined-pay.html) — 问题：标准 x402 每次请求都要签名付款，高频微调用会不断弹钱包、耗 Gas；企业还需要额度、订阅与可审计计量。 证据位置：Nevermined 在 x402
+- [EIP-5792：钱包批量调用 API](https://chain.specul.com/eip-5792-wallet-call-api.html) — 交集：Agent 或 dApp 可以让用户在钱包里一次确认多步链上写入（授权、兑换、注册等），并通过 wallet_getCapabilities 发现钱包是否
+- [ERC-7710：智能合约委托（Smart Contract Delegation）](https://chain.specul.com/erc-7710-smart-contract-delegation.html) — 交集：ERC-7710 把“有限权限委托”做成标准接口：智能账户可以授权 DelegationManager 代为调用，让 AI agent 在明确边界内替用户
+- [ERC-7715：向钱包请求执行权限](https://chain.specul.com/erc-7715-wallet-permissions.html) — 交集：Agent 可以请求带规则（如到期时间、额度上限）的执行权限，由钱包强制约束，从而在用户离线或不必逐笔确认时执行交易，这是“代理支付/自动执行”的关键授权
+- [ERC-7683：跨链意图（Cross Chain Intents）](https://chain.specul.com/erc-7683-cross-chain-intents.html) — 交集：Agent 可以作为 solver 或代为发起意图，用统一的 resolver 接口解析不同协议的订单（步骤、变量、支付与假设），再评估和执行跨链操作，降
+- [EIP-7594：PeerDAS 对等数据可用性采样](https://chain.specul.com/eip-7594-peerdas.html) — 交集：PeerDAS 让节点只下载部分数据即可验证 blob 数据可用，降低 L2 发布数据的成本；对 AI 的间接意义是链上存证、数据凭证与训练数据哈希批量发
+- [OpenID for Verifiable Presentations 1.0（OID4VP）](https://chain.specul.com/oid4vp.html) — 交集：OID4VP 规定验证方如何向持有者（钱包/agent）请求并接收可验证凭据，让“出示资质”标准化，是 EUDI 钱包、mDL 与各类数字身份钱包的通用出
+- [SD-JWT VC：基于 SD-JWT 的可验证数字凭据](https://chain.specul.com/sd-jwt-vc.html) — 交集：SD-JWT VC 把可选择性披露的 JWT 做成数字凭据格式，钱包或 agent 只出示必要声明（如“已满 18 岁”而非生日），并可用 Key Bin
+- [W3C 可验证凭据数据完整性 1.0](https://chain.specul.com/w3c-vc-data-integrity.html) — 交集：给 JSON-LD 等结构化凭据加密码学证明，使 agent 之间交换的授权、资质、履约记录可以离线验证且不被篡改，可与选择性披露签名套件组合。 适用范围
+- [欧盟数字身份钱包架构与参考框架（EUDI Wallet ARF）](https://chain.specul.com/eudi-wallet-arf.html) — 交集：EUDI 钱包由用户持有身份与资质凭据，可通过 OID4VP、SD-JWT VC、mDoc 等向在线服务出示；当 agent 代表用户操作时，这套框架决定
+- [欧盟《数据法案》（Data Act）](https://chain.specul.com/eu-data-act.html) — 交集：联网设备数据的使用权与共享规则，直接影响 AI 训练语料与 IoT 数据的获取边界；云服务切换条款也影响模型与数据在云之间的迁移。 适用范围：欧盟《数据法
+- [Eclipse Dataspace Protocol（DSP）](https://chain.specul.com/eclipse-dataspace-protocol.html) — 交集：数据空间用机器可读策略约束“这份数据能否用于训练/评测/商用”，DSP 把数据目录发布、合同协商与数据访问变成可互操作的状态机，是 AI 数据授权流通的基
+- [W3C ODRL 信息模型 2.2](https://chain.specul.com/w3c-odrl.html) — 交集：用标准策略语言表达数据“可用于训练 / 禁止转售 / 需署名 / 限地域”，可供数据空间、数据集卡片或 agent 在取数前自动检查使用许可。 适用范围：
+- [Data Provenance Initiative：AI 数据集许可与归属审计](https://chain.specul.com/data-provenance-initiative.html) — 交集：系统审计 1800+ 文本数据集的来源、许可与归属，并推出 Data Provenance Explorer，为 AI 训练数据合规与溯源研究提供可查证的
+- [W3C PROV-O：PROV 本体](https://chain.specul.com/w3c-prov-o.html) — 交集：用统一的实体—活动—主体（Entity / Activity / Agent）关系描述训练数据、模型与输出从何而来、经谁处理，可用于数据集谱系与审计图谱。
+- [SPDX 3.0.1 AI 规范（AI Profile）](https://chain.specul.com/spdx-3-ai-profile.html) — 交集：以“物料清单（BOM）”方式记录 AI 系统、模型与数据集的许可证、作者、依赖和安全引用，便于模型供应链尽职调查与自动化合规检查。 适用范围：SPDX 3
+- [CycloneDX ML-BOM（机器学习物料清单）](https://chain.specul.com/cyclonedx-mlbom.html) — 交集：把模型、数据集、训练方法与框架配置整理成机器可读的 BOM，用于回答“这个模型用了什么数据、依赖什么框架、有没有已知风险”。 适用范围：CycloneDX
+- [MLCommons Croissant：ML 数据集元数据词汇](https://chain.specul.com/mlcommons-croissant.html) — 交集：给数据集提供统一的机器可读元数据（字段、划分、许可与加载方式），让 agent 或检索系统能准确发现、比较并复现数据集，而不是靠 README 猜格式。 
+- [Golem Network：去中心化算力市场](https://chain.specul.com/golem-network.html) — 交集：Golem 把闲置的 CPU/GPU 计算资源组织成去中心化市场，可运行批处理、渲染与通用计算任务；AI 推理需要把模型封装为任务镜像并自行处理输入输出与
+- [Aethir：分布式 GPU 云算力网络](https://chain.specul.com/aethir-network.html) — 交集：Aethir 把企业级 GPU 聚合为按需算力网络，面向 AI 训练与推理、云游戏与实时渲染；对需要弹性 GPU 的团队是传统云的另一种采购路径。 适用范
+- [Render Network：分布式 GPU 渲染与 AI 计算网络](https://chain.specul.com/render-compute-network.html) — 交集：Render 从分布式 3D 渲染扩展到 Render Compute Network，把消费级高端 GPU 节点用于推理、微调与数据处理，适合对成本敏感
