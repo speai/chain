@@ -17,12 +17,13 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="brand.js?v=0f5068992789"></script>
-<link href="brand.css?v=0f5068992789" rel="stylesheet"/>
+<script defer="" src="brand.js?v=b5b4ab3c7f9b"></script>
+<link href="brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
 <link href="chain.css?v=ba898dc76c02" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"ERC-721：每个 token 都唯一的 ownership 标准 · 链","description":"交集：为「唯一物品」提供所有权记录——每个 tokenId 唯一、不可拆分，标准用 ownerOf 与 tokenURI 记录归属与元数据；适合数字藏品、门票、身份凭证与资产凭证。 适用范围：OpenZeppelin 文档说明 ERC-721 比 ERC-20 复杂，带多个可选扩展；tokenURI","url":"https://chain.specul.com/erc721-token-standard.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<link href="https://chain.specul.com/erc721-token-standard.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/erc721-token-standard.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/erc721-token-standard.html" hreflang="x-default" rel="alternate"/></head>
+<link href="https://chain.specul.com/erc721-token-standard.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/erc721-token-standard.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/erc721-token-standard.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
+</head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
