@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"W3C 去中心化标识符 DID · 链","description":"交集：给智能体、设备或数据集一个可解析的标识，解析出的 DID 文档里放公钥与服务端点，用于证明「我控制这个标识」而无需向某个机构申请。适用范围：规范只定义语法、数据模型、核心属性与解析过程，不规定底层用什么技术或密码学，也不保证文档里的断言为真——作者明确写了 alsoKnownAs 的存在并不证","url":"https://chain.specul.com/w3c-did.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://chain.specul.com/w3c-did.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/w3c-did.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/w3c-did.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
