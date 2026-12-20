@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"SD-JWT VC：基于 SD-JWT 的可验证数字凭据 · 链","description":"交集：SD-JWT VC 把可选择性披露的 JWT 做成数字凭据格式，钱包或 agent 只出示必要声明（如“已满 18 岁”而非生日），并可用 Key Binding 证明持有密钥。 适用范围：IETF OAuth 工作组文档（draft-ietf-oauth-sd-jwt-vc-19，2026-","url":"https://chain.specul.com/sd-jwt-vc.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://chain.specul.com/sd-jwt-vc.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/sd-jwt-vc.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/sd-jwt-vc.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
