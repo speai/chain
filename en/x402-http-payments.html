@@ -94,8 +94,8 @@
 <p class="fx-crumb"><a href="index.html">← Back to Chain</a></p>
 <div class="fx-top"><span class="fx-badge">Payments &amp; settlement</span></div>
 <h1>x402: paying for APIs over HTTP 402</h1>
-<p class="fx-entry-lead">The intersection: putting pay-per-call back into HTTP semantics — the server returns 402 plus payment instructions, the client pays, then receives the resource, with no accounts, sessions or credential management. For AI agents this means tool calls can carry their own budget: a paid API call and its payment settle in the same request path.<br/>Scope: the official docs describe a five-step flow (request, 402 instructions, payment payload, verification and settlement by the server or a facilitator, resource) and state that the standard itself has zero fees and supports batched EVM settlement.<br/>Open: finality, refunds, disputes and compliance sit with the specific service and on-chain asset, not the protocol layer; this entry does not judge any x402 service’s pricing or reliability.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Protocol Basis</dt><dd>HTTP 402 Payment Required</dd></div><div><dt>Protocol Fee / protocol fee</dt><dd>0 (the standard itself, official docs)</dd></div><div><dt>Settlement / settlement</dt><dd>EVM Batch Settlement</dd></div><div><dt>Applicable Users</dt><dd>Service providers, buyers, AI agents</dd></div><div><dt>Licence</dt><dd>Apache-2.0 (official documentation statement)</dd></div></dl></section>
+<p class="fx-entry-lead">The intersection: putting pay-per-call back into HTTP semantics — the server returns 402 plus payment instructions, the client pays, then receives the resource, with no accounts, sessions or credential management. For AI agents this means tool calls can carry their own budget: a paid API call and its payment settle in the same request path.<br/>Scope: the official docs describe a five-step flow (request, 402 instructions, payment payload, verification and settlement by the server or a facilitator, resource) and state that the standard itself has zero fees and supports batched EVM settlement.<br/>Cross-chain extension: on 16 December 2026 the official repository merged the NEAR Intents `exact` scheme spec — the client pays a source asset on any supported origin network, the merchant receives an exact amount of a destination asset on any supported destination network, and the NEAR Intents solver network executes the swap in between (x402's first cross-chain payment option); the official repository lists the spec and a TypeScript mechanism package.<br/>Open: finality, refunds, disputes and compliance sit with the specific service and on-chain asset, not the protocol layer; this entry does not judge any x402 service’s pricing or reliability.</p>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Protocol Basis</dt><dd>HTTP 402 Payment Required</dd></div><div><dt>Protocol Fee / protocol fee</dt><dd>0 (the standard itself, official docs)</dd></div><div><dt>Settlement / settlement</dt><dd>EVM Batch Settlement</dd></div><div><dt>Applicable Users</dt><dd>Service providers, buyers, AI agents</dd></div><div><dt>Licence</dt><dd>Apache-2.0 (official documentation statement)</dd></div><div><dt>跨链方案 / cross-chain</dt><dd>NEAR Intents `exact` 方案（官方仓库规范，2026-12-16 合入；1Click Swap API 结算）</dd></div><div><dt>Protocol status</dt><dd>Already deployed</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
 <blockquote>x402 is the open payment standard that enables services to charge for access to their APIs and content directly over HTTP.</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://docs.x402.org/" rel="noopener">https://docs.x402.org/</a></figcaption>
@@ -107,10 +107,18 @@
 <figure class="fx-evidence">
 <blockquote>Native support for machine-to-machine payments, enabling seamless use by AI agents</blockquote>
 <figcaption><span class="fx-ev-n">3</span> <a href="https://docs.x402.org/" rel="noopener">https://docs.x402.org/</a></figcaption>
+</figure>
+<figure class="fx-evidence">
+<blockquote>The `exact` payment scheme for NEAR Intents uses the NEAR Intents 1Click Swap API as the settlement backend. A client pays a source asset on any supported origin network. The resource server (merchant) receives an exact amount of a destination asset on any supported destination network. The NEAR Intents solver network executes the cross-chain swap in between.</blockquote>
+<figcaption><span class="fx-ev-n">4</span> <a href="https://github.com/x402-foundation/x402/blob/main/specs/schemes/exact/scheme_exact_nearintents.md" rel="noopener">https://github.com/x402-foundation/x402/blob/main/specs/schemes/exact/scheme_exact_nearintents.md</a></figcaption>
+</figure>
+<figure class="fx-evidence">
+<blockquote>The client pays with a plain transfer to a single-use deposit address and presents the transaction: the asset transfer method is `transaction-proof` in `instrument` mode, with the `upfront` payment flow. 1Click then delivers to the merchant: the asset delivery method is `near-intents`.</blockquote>
+<figcaption><span class="fx-ev-n">5</span> <a href="https://github.com/x402-foundation/x402/blob/main/specs/schemes/exact/scheme_exact_nearintents.md" rel="noopener">https://github.com/x402-foundation/x402/blob/main/specs/schemes/exact/scheme_exact_nearintents.md</a></figcaption>
 </figure></section>
 <section class="fx-entry-sec"><h2>Source and licence</h2>
 <dl class="fx-specs">
-<div><dt>Source checked</dt><dd>2026-11-17</dd></div>
+<div><dt>Source checked</dt><dd>2026-12-22</dd></div>
 <div><dt>Licence / kind</dt><dd>official-documentation</dd></div>
 <div><dt>Licence evidence</dt><dd><a href="https://docs.x402.org/" rel="noopener">https://docs.x402.org/</a></dd></div>
 <div><dt>Category</dt><dd>Payments &amp; settlement</dd></div>
