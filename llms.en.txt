@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-66 entries.
+67 entries.
 
 - [Directory](https://chain.specul.com/index.html)
 - [How to use](https://chain.specul.com/about.html)
@@ -73,3 +73,4 @@
 - [Golem Network: decentralized compute marketplace](https://chain.specul.com/golem-network.html) — Intersection: Golem organizes idle CPU/GPU resources into a decentralized market
 - [Aethir: distributed GPU cloud compute network](https://chain.specul.com/aethir-network.html) — Intersection: Aethir aggregates enterprise-grade GPUs into an on-demand network 
 - [Render Network: distributed GPU rendering and AI compute network](https://chain.specul.com/render-compute-network.html) — Intersection: Render extends from distributed 3D rendering to the Render Compute
+- [Actual Computer / actual-cpp: Bittensor Subnet 95's decentralised inference network and open engine](https://chain.specul.com/actual-computer.html) — Intersection: Actual Computer operates Bittensor Subnet 95, offering per-session

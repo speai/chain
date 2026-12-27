@@ -69,9 +69,11 @@
   <url><loc>https://chain.specul.com/golem-network.html</loc></url>
   <url><loc>https://chain.specul.com/aethir-network.html</loc></url>
   <url><loc>https://chain.specul.com/render-compute-network.html</loc></url>
+  <url><loc>https://chain.specul.com/actual-computer.html</loc></url>
   <url><loc>https://chain.specul.com/2026.html</loc></url>
   <url><loc>https://chain.specul.com/en/about.html</loc></url>
   <url><loc>https://chain.specul.com/en/acp-agentic-commerce.html</loc></url>
+  <url><loc>https://chain.specul.com/en/actual-computer.html</loc></url>
   <url><loc>https://chain.specul.com/en/aethir-network.html</loc></url>
   <url><loc>https://chain.specul.com/en/akash-network.html</loc></url>
   <url><loc>https://chain.specul.com/en/ap2-agent-payments.html</loc></url>
@@ -139,9 +141,9 @@
   <url><loc>https://chain.specul.com/en/w3c-vc-data-integrity.html</loc></url>
   <url><loc>https://chain.specul.com/en/w3c-verifiable-credentials.html</loc></url>
   <url><loc>https://chain.specul.com/en/x402-http-payments.html</loc></url>
-  <url><loc>https://chain.specul.com/deep-reads/</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
-  <url><loc>https://chain.specul.com/deep-reads/verifiable-credentials-for-agents.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
-  <url><loc>https://chain.specul.com/en/2026.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
-  <url><loc>https://chain.specul.com/en/deep-reads/</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
-  <url><loc>https://chain.specul.com/en/deep-reads/verifiable-credentials-for-agents.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/deep-reads/verifiable-credentials-for-agents.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/en/2026.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/en/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
+  <url><loc>https://chain.specul.com/en/deep-reads/verifiable-credentials-for-agents.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
 </urlset>
