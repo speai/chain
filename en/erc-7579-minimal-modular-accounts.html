@@ -17,12 +17,12 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="/brand.js?v=ce12874e790f"></script>
-<link href="/brand.css?v=ce12874e790f" rel="stylesheet"/>
-<link href="/site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<script defer="" src="/brand.js?v=56a95f790cbd"></script>
+<link href="/brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<link href="/site.css?v=ea1ef01f7a54" rel="stylesheet"/>
 <link href="/chain.css?v=ba898dc76c02" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"ERC-7579: Minimal Modular Smart Accounts | Chain","description":"Intersection: agent wallets need to compose validators, executors, hooks and recovery modules; ERC-7579 provides a minimal interface set so different…","url":"https://chain.specul.com/en/erc-7579-minimal-modular-accounts.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<meta content="ERC-7579: Minimal Modular Smart Accounts | Chain" name="twitter:title"/><meta content="Intersection: agent wallets need to compose validators, executors, hooks and recovery modules; ERC-7579 provides a minimal interface set so different…" name="twitter:description"/><link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/erc-7579-minimal-modular-accounts.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=2da744eac879"/>
+<meta content="ERC-7579: Minimal Modular Smart Accounts | Chain" name="twitter:title"/><meta content="Intersection: agent wallets need to compose validators, executors, hooks and recovery modules; ERC-7579 provides a minimal interface set so different…" name="twitter:description"/><link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/erc-7579-minimal-modular-accounts.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
@@ -92,7 +92,7 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html">← Back to Chain</a></p>
-<div class="fx-top"><span class="fx-badge">Protocol records</span></div>
+<div class="fx-top"><span class="fx-badge">Accounts &amp; permissions</span></div>
 <h1>ERC-7579: Minimal Modular Smart Accounts</h1>
 <p class="fx-entry-lead">Intersection: agent wallets need to compose validators, executors, hooks and recovery modules; ERC-7579 provides a minimal interface set so different implementations can plug modules into each other.<br/>Scope: the official spec only defines minimal account/module interfaces, module types and install/uninstall behaviour; it does not prescribe security policy or guarantee that every module is audited. Existing accounts may become compatible via proxy upgrades or fallback adapters, but not automatically.<br/>Open: permission conflicts after module composition, upgrade paths, module registries and supply-chain security remain the responsibility of account implementers and auditors.</p>
 <section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Introduced</dt><dd>2023-12-14</dd></div><div><dt>Core objects</dt><dd>modular smart account + module types</dd></div><div><dt>Module types</dt><dd>Validation / Execution / Fallback / Hooks</dd></div><div><dt>Protocol status</dt><dd>Draft (Official Status Draft)</dd></div><div><dt>Licence</dt><dd>CC0 (ERC text, refer to the official page)</dd></div></dl></section>
@@ -113,10 +113,10 @@
 <div><dt>Source checked</dt><dd>2026-11-19</dd></div>
 <div><dt>Licence / kind</dt><dd>official-specification</dd></div>
 <div><dt>Licence evidence</dt><dd><a href="https://eips.ethereum.org/EIPS/eip-7579" rel="noopener">https://eips.ethereum.org/EIPS/eip-7579</a></dd></div>
-<div><dt>Category</dt><dd>Protocol records</dd></div>
+<div><dt>Category</dt><dd>Accounts &amp; permissions</dd></div>
 </dl>
 </section>
-<section class="fx-entry-sec"><h2>More in this category</h2><ul class="fx-list"><li><a href="/en/arbitrum-nitro.html">Arbitrum Nitro: optimistic rollup with interactive fraud proofs</a></li><li><a href="/en/chainlink-data-feeds.html">Chainlink Data Feeds: aggregating off-chain prices into on-chain reads</a></li><li><a href="/en/did-resolution.html">DID Resolution: resolving identifiers into verifiable documents</a></li></ul></section>
+<section class="fx-entry-sec"><h2>More in this category</h2><ul class="fx-list"><li><a href="/en/safe-smart-account.html">Safe smart account: multisig, threshold and account abstraction</a></li><li><a href="/en/eip-1271.html">ERC-1271: Standard Signature Validation Method for Contracts</a></li><li><a href="/en/eip-712.html">EIP-712: Typed Structured Data Hashing and Signing</a></li></ul></section>
 <section class="fx-entry-sec"><h2>Next step</h2><ul class="fx-list"><li><a href="https://specul.com/en/domain-trust.html">A framework for licences, evals and credentials</a></li><li><a href="https://specul.com/en/topic-agent.html">Build agents: permissions, payments, guardrails</a></li></ul></section>
 <p><a class="fx-source" href="https://eips.ethereum.org/EIPS/eip-7579" rel="noopener">Open the official page →</a></p>
 <p class="fx-crumb"><a href="index.html">← Back to Chain</a></p>
@@ -148,17 +148,12 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
-<a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
-<a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
-<a href="https://models.specul.com/en/"><span aria-hidden="true" class="ti">▦</span>Models</a>
-<a href="https://demos.specul.com/en/"><span aria-hidden="true" class="ti">▷</span>Demos</a>
-<a href="https://oss.specul.com/en/"><span aria-hidden="true" class="ti">▧</span>OSS</a>
-<a href="https://hardware.specul.com/en/"><span aria-hidden="true" class="ti">▣</span>Chips</a>
-<a href="https://papers.specul.com/en/"><span aria-hidden="true" class="ti">▥</span>Papers</a>
-<a aria-current="page" href="https://chain.specul.com/en/"><span aria-hidden="true" class="ti">◇</span>Chain</a>
-<a data-nav-group="external" href="https://nav.specul.com/en/"><span aria-hidden="true" class="ti">↗</span>Nav</a>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="Quick navigation">
+    <a href="https://specul.com/en/"><span class="ti" aria-hidden="true">◎</span>Home</a>
+    <a href="https://learn.specul.com/en/"><span class="ti" aria-hidden="true">▤</span>Learn</a>
+    <a href="https://tools.specul.com/en/"><span class="ti" aria-hidden="true">◈</span>Tools</a>
+    <a href="https://models.specul.com/en/"><span class="ti" aria-hidden="true">▦</span>Models</a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More (current section is in this menu)" data-current="true"><span class="ti" aria-hidden="true">⋯</span>More</button>
 </nav>
 </body>
 </html>
