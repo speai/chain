@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-67 条。
+68 条。
 
 - [目录](https://chain.specul.com/index.html)
 - [怎么用](https://chain.specul.com/about.html)
@@ -74,3 +74,4 @@
 - [Aethir：分布式 GPU 云算力网络](https://chain.specul.com/aethir-network.html) — 交集：Aethir 把企业级 GPU 聚合为按需算力网络，面向 AI 训练与推理、云游戏与实时渲染；对需要弹性 GPU 的团队是传统云的另一种采购路径。 适用范
 - [Render Network：分布式 GPU 渲染与 AI 计算网络](https://chain.specul.com/render-compute-network.html) — 交集：Render 从分布式 3D 渲染扩展到 Render Compute Network，把消费级高端 GPU 节点用于推理、微调与数据处理，适合对成本敏感
 - [Actual Computer / actual-cpp：Bittensor Subnet 95 的去中心化推理网络与开源引擎](https://chain.specul.com/actual-computer.html) — 交集：Actual Computer 是 Bittensor Subnet 95 的运营方，提供面向 Agent 的、每个 session 独立的推理服务；它把
+- [DataDance Chain（DDC）：面向 AI 数据资产的 EVM L2 与 ERC-7962 草案](https://chain.specul.com/datadance-chain.html) — 交集：DataDance 做 AI 数据资产网络，12-28 在香港宣布 DataDance Chain（DDC）主网上线——EVM 兼容的以太坊 L2，把原始

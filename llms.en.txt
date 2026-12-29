@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-67 entries.
+68 entries.
 
 - [Directory](https://chain.specul.com/index.html)
 - [How to use](https://chain.specul.com/about.html)
@@ -74,3 +74,4 @@
 - [Aethir: distributed GPU cloud compute network](https://chain.specul.com/aethir-network.html) — Intersection: Aethir aggregates enterprise-grade GPUs into an on-demand network 
 - [Render Network: distributed GPU rendering and AI compute network](https://chain.specul.com/render-compute-network.html) — Intersection: Render extends from distributed 3D rendering to the Render Compute
 - [Actual Computer / actual-cpp: Bittensor Subnet 95's decentralised inference network and open engine](https://chain.specul.com/actual-computer.html) — Intersection: Actual Computer operates Bittensor Subnet 95, offering per-session
+- [DataDance Chain (DDC): an EVM L2 for AI data assets and the ERC-7962 draft](https://chain.specul.com/datadance-chain.html) — Intersection: DataDance runs an AI data-asset network and announced on 28 Decemb
