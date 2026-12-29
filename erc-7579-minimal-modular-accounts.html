@@ -17,12 +17,12 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="brand.js?v=ce12874e790f"></script>
-<link href="brand.css?v=ce12874e790f" rel="stylesheet"/>
-<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<script defer="" src="brand.js?v=56a95f790cbd"></script>
+<link href="brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<link href="site.css?v=ea1ef01f7a54" rel="stylesheet"/>
 <link href="chain.css?v=ba898dc76c02" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"ERC-7579：最小模块化智能账户 · 链","description":"交集：Agent 钱包要把验证器、执行器、Hook 与恢复模块拆开组合；ERC-7579 给了一套最小接口，让不同实现能互相插模块。 适用范围：官方规范只规定账户与模块的最小接口、模块类型与安装/卸载行为；它不规定具体安全策略，也不保证每个模块经过审计。已有账户可能通过代理升级或 fallback ","url":"https://chain.specul.com/erc-7579-minimal-modular-accounts.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/erc-7579-minimal-modular-accounts.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=2da744eac879"/>
+<link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="zh-CN" rel="alternate"/><link href="https://chain.specul.com/en/erc-7579-minimal-modular-accounts.html" hreflang="en" rel="alternate"/><link href="https://chain.specul.com/erc-7579-minimal-modular-accounts.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
@@ -92,7 +92,7 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回链</span><span data-en="">← Back to Chain</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">协议档案</span><span data-en="">Protocol records</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">账户与权限</span><span data-en="">Accounts &amp; permissions</span></span></div>
 <h1><span data-zh="">ERC-7579：最小模块化智能账户</span><span data-en="">ERC-7579: Minimal Modular Smart Accounts</span></h1>
 <p class="fx-entry-lead"><span data-zh="">交集：Agent 钱包要把验证器、执行器、Hook 与恢复模块拆开组合；ERC-7579 给了一套最小接口，让不同实现能互相插模块。<br/>适用范围：官方规范只规定账户与模块的最小接口、模块类型与安装/卸载行为；它不规定具体安全策略，也不保证每个模块经过审计。已有账户可能通过代理升级或 fallback adapter 兼容，但不是自动兼容。<br/>未解决：模块组合后的权限冲突、升级路径、模块注册表与供应链安全，仍要由账户实现方与审计方各自处理。</span><span data-en="">Intersection: agent wallets need to compose validators, executors, hooks and recovery modules; ERC-7579 provides a minimal interface set so different implementations can plug modules into each other.<br/>Scope: the official spec only defines minimal account/module interfaces, module types and install/uninstall behaviour; it does not prescribe security policy or guarantee that every module is audited. Existing accounts may become compatible via proxy upgrades or fallback adapters, but not automatically.<br/>Open: permission conflicts after module composition, upgrade paths, module registries and supply-chain security remain the responsibility of account implementers and auditors.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>提出 / created</dt><dd>2023-12-14</dd></div><div><dt>核心对象 / object</dt><dd>modular smart account + module types</dd></div><div><dt>模块类型 / module types</dt><dd>Validation / Execution / Fallback / Hooks</dd></div><div><dt>协议状态 / status</dt><dd>草案（官方状态 Draft）</dd></div><div><dt>许可 / license</dt><dd>CC0（ERC 文本，以官方页为准）</dd></div></dl></section>
@@ -113,10 +113,10 @@
 <div><dt><span data-zh="">资料时间</span><span data-en="">Source checked</span></dt><dd>2026-11-19</dd></div>
 <div><dt><span data-zh="">许可 / 类型</span><span data-en="">Licence / kind</span></dt><dd>official-specification</dd></div>
 <div><dt><span data-zh="">许可说明</span><span data-en="">Licence evidence</span></dt><dd><a href="https://eips.ethereum.org/EIPS/eip-7579" rel="noopener">https://eips.ethereum.org/EIPS/eip-7579</a></dd></div>
-<div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">协议档案</span><span data-en="">Protocol records</span></dd></div>
+<div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">账户与权限</span><span data-en="">Accounts &amp; permissions</span></dd></div>
 </dl>
 </section>
-<section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="arbitrum-nitro.html"><span data-zh="">Arbitrum Nitro：乐观汇总与交互式欺诈证明</span><span data-en="">Arbitrum Nitro: optimistic rollup with interactive fraud proofs</span></a></li><li><a href="chainlink-data-feeds.html"><span data-zh="">Chainlink Data Feeds：把链下价格聚合成链上读数</span><span data-en="">Chainlink Data Feeds: aggregating off-chain prices into on-chain reads</span></a></li><li><a href="did-resolution.html"><span data-zh="">DID Resolution：把标识解析成可核验文档</span><span data-en="">DID Resolution: resolving identifiers into verifiable documents</span></a></li></ul></section>
+<section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="safe-smart-account.html"><span data-zh="">Safe 智能账户：多签、阈值与账户抽象</span><span data-en="">Safe smart account: multisig, threshold and account abstraction</span></a></li><li><a href="eip-1271.html"><span data-zh="">ERC-1271：合约账户签名验证</span><span data-en="">ERC-1271: Standard Signature Validation Method for Contracts</span></a></li><li><a href="eip-712.html"><span data-zh="">EIP-712：类型化结构化数据哈希与签名</span><span data-en="">EIP-712: Typed Structured Data Hashing and Signing</span></a></li></ul></section>
 <section class="fx-entry-sec"><h2><span data-zh="">下一步</span><span data-en="">Next step</span></h2><ul class="fx-list"><li><a href="https://specul.com/domain-trust.html"><span data-zh="">许可、评测、凭证的判断框架</span><span data-en="">A framework for licences, evals and credentials</span></a></li><li><a href="https://specul.com/topic-agent.html"><span data-zh="">搭智能体：权限、支付与护栏</span><span data-en="">Build agents: permissions, payments, guardrails</span></a></li></ul></section>
 <p><a class="fx-source" href="https://eips.ethereum.org/EIPS/eip-7579" rel="noopener"><span data-zh="">去官网看原页</span><span data-en="">Open the official page</span> →</a></p>
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回链</span><span data-en="">← Back to Chain</span></a></p>
@@ -148,17 +148,12 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
-<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
-<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
-<a aria-current="page" href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-current="true" data-ui-aria-label-zh="更多（当前栏目在菜单内）" data-ui-aria-label-en="More (current section is in this menu)"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
 </nav>
 </body>
 </html>
